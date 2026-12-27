@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Hidden Room Marker</name>
+    <directory>hiddenroommarker</directory>
+    <id>3863714584</id>
+    <description>【中文介绍】
+一键查看本层隐藏房 &amp; 大房间炸隐藏门位精准辅助！
+
+功能说明：
+1. 按 [右 Alt]：在小地图上切换显示 / 隐藏本层所有隐藏房，包括：
+   - 普通隐藏房（Secret Room）
+   - 超级隐藏房（Super Secret Room）
+   - 红色隐藏房 / 究极隐藏房（Ultra Secret Room）
+   （已兼容 MinimapAPI 小地图模组与 Repentance+）
+
+2. 按 [右 Ctrl]：切换开启 / 关闭墙面蓝色发光门框提示（复刻原版该隐魂石 / 红钥匙门框样式，重着色为蓝色以作区分）：
+   - 专为 2×1、1×2、2×2 及 L 型大房间设计，一眼看清炸弹该放在哪一面墙的哪个门位。
+   - 自动按原版隐藏房生成规则过滤掉不可能刷出隐藏房的位置（排除门前被石头/深坑堵住、隔壁房间门位被堵、窄房禁门墙、地图边界外，以及 Boss 房/恶魔房/天使房相邻格）。
+
+---
+
+[English Description]
+Toggle secret rooms on the minimap and highlight valid secret door wall slots (perfect for bombing secret rooms in large rooms)!
+
+Features:
+1. Press [Right Alt]: Toggle revealing/hiding all Secret Rooms, Super Secret Rooms, and Ultra Secret Rooms on the current floor's minimap (compatible with vanilla minimap, MinimapAPI, and Repentance+).
+2. Press [Right Ctrl]: Toggle Soul of Cain-style glowing blue door outlines on walls that can legitimately lead to a secret room (great for aligning bombs in 2x1, 1x2, 2x2, and L-shaped rooms). Automatically filters out impossible placements such as blocked entrances, blocked neighboring room door slots, map borders, and cells adjacent to Boss/Devil/Angel rooms.</description>
+    <version>1.3</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Tweaks"/>
+</metadata>

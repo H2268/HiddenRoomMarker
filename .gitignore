@@ -1,0 +1,4 @@
+*.log
+disable.it
+.DS_Store
+Thumbs.db
